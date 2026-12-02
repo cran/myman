@@ -1,3 +1,79 @@
+2026-12-02  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): Release 0.16.0
+
+ 	* README.md: Update totals to 2458
+	* R/myman.R: Idem
+	* man/myman.Rd: Rerendered
+
+	* raw/myman_2026-12-02-08-00.csv: Now 49 posts aimed at Jordan
+	* raw/myman_2026-12-02-08-00.rds: Idem
+	* raw/allposts_2026-12-02-08-01.csv: Now 2458 total posts
+	* inst/myman/myman.csv: Idem
+	* raw/blocks.R: Updated processor
+
+2026-11-30  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): Roll micro release and date
+
+	* README.md: Mark beginning of wave sixteen
+	* R/myman.R (read.mm): Idem
+
+	* raw/myman_2026-11-30-07-25.csv: 38 new posts aimed at Jordan
+	* raw/myman_2026-11-30-07-25.rds: Idem
+	* raw/allposts_2026-11-30-07-26.csv: Now 2447 total posts
+	* inst/myman/myman.csv: Idem
+	* raw/blocks.R: Updated processor
+
+2026-11-16  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): [GitHub Only] Release 0.15.0
+
+ 	* README.md: Update totals to 2409
+	* R/myman.R: Idem
+	* man/myman.Rd: Rerendered
+
+2026-11-15  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): Roll micro release and date
+
+	* raw/myman_2026-11-15-18-08.csv: Now 100 posts aimed at Duffy
+	* raw/myman_2026-11-15-18-08.rds: Idem
+	* raw/allposts_2026-11-15-18-08.csv: Now 2409 total posts
+	* inst/myman/myman.csv: Idem
+	* raw/blocks.R: Updated processor
+
+2026-11-14  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): Roll micro release and date
+
+	* README.md: Mark beginning of wave fifteen
+	* R/myman.R (myman): Idem
+
+	* raw/myman_2026-11-14-18-47.csv: 55 new posts aimed at Duffy
+	* raw/myman_2026-11-14-18-47.rds: Idem
+	* raw/allposts_2026-11-14-18-48.csv: Now 2364 total posts
+	* inst/myman/myman.csv: Idem
+	* raw/blocks.R: Updated processor
+
+2026-11-13  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): [GitHub Only] Release 0.14.0
+
+2026-11-11  Dirk Eddelbuettel  <edd@debian.org>
+
+	* DESCRIPTION (Version, Date): Roll micro release and date
+
+	* raw/myman_2026-11-11-13-09.csv: Now 100 posts aimed at Johnson
+	* raw/myman_2026-11-11-13-09.rds: Idem
+	* raw/allposts_2026-11-11-13-10.csv: Now 2284 total posts
+	* inst/myman/myman.csv: Idem
+	* raw/blocks.R: Updated processor
+
+	* README.md: Update totals
+	* R/myman.R: Idem
+	* man/myman.Rd: Rerendered
+
 2026-11-02  Dirk Eddelbuettel  <edd@debian.org>
 
 	* DESCRIPTION (Version, Date): Release 0.13.0
